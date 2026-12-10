@@ -2,6 +2,12 @@
 
 Using [BlenderProc](https://github.com/DLR-RM/BlenderProc) to create training images from a Structural Causal Model (SCM).
 
+## Representational Complexity Extension
+
+This fork extends `causal_images` to generate controlled, low-resolution (`64×64`) classification benchmarks of increasing semantic (`A1`–`A3`) and nuisance (`B0`–`B4`) complexity, with strict counterfactual test sets for evaluating DNN representational similarity measures. See [PROJECT_PLAN.md](PROJECT_PLAN.md) for the full design, experimental plan, and decision log.
+
+> **Note:** This representational-complexity extension (design documentation and implementation on the `complexity-benchmark` branch) is coded by Antigravity (Google DeepMind's AI coding assistant).
+
 ## Setup
 
 The package must be installed into Blender's addons, for example with
